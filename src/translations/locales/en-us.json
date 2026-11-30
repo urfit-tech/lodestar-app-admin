@@ -3281,6 +3281,7 @@
   "sale.InvoiceCard.uniformNumber": "Uniform Invoice Number",
   "sale.InvoiceCard.uniformTitle": "Invoice Title",
   "sale.InvoiceCard.voidInvoice": "Void Invoice",
+  "sale.InvoiceCard.voidInvoiceFailed": "Invoice void failed: {reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "Invoice Void Successful",
   "sale.JitsiDemoModal.copyInviteLink": "Copy Invite Link",
   "sale.JitsiDemoModal.endCall": "End Call",

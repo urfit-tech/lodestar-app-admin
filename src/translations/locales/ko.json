@@ -3279,6 +3279,7 @@
   "sale.InvoiceCard.uniformNumber": "송장 번호",
   "sale.InvoiceCard.uniformTitle": "송장 제목",
   "sale.InvoiceCard.voidInvoice": "송장 폐기",
+  "sale.InvoiceCard.voidInvoiceFailed": "송장 폐기 실패: {reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "송장 폐기 성공",
   "sale.JitsiDemoModal.copyInviteLink": "초대 링크 복사",
   "sale.JitsiDemoModal.endCall": "통화 종료",

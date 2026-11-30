@@ -3279,6 +3279,7 @@
   "sale.InvoiceCard.uniformNumber": "Mã số thuế hóa đơn",
   "sale.InvoiceCard.uniformTitle": "Tiêu đề hóa đơn",
   "sale.InvoiceCard.voidInvoice": "Hủy hóa đơn",
+  "sale.InvoiceCard.voidInvoiceFailed": "Hủy hóa đơn thất bại: {reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "Hủy hóa đơn thành công",
   "sale.JitsiDemoModal.copyInviteLink": "Sao chép liên kết mời",
   "sale.JitsiDemoModal.endCall": "Kết thúc cuộc gọi",
