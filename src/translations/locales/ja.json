@@ -3172,6 +3172,7 @@
   "sale.InvoiceCard.uniformNumber": "請求書番号",
   "sale.InvoiceCard.uniformTitle": "請求書名義",
   "sale.InvoiceCard.voidInvoice": "請求書を無効にする",
+  "sale.InvoiceCard.voidInvoiceFailed": "請求書の無効化に失敗しました：{reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "請求書の無効化に成功しました",
   "sale.JitsiDemoModal.copyInviteLink": "招待リンクをコピー",
   "sale.JitsiDemoModal.endCall": "通話を終了",

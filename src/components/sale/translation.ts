@@ -206,6 +206,10 @@ const saleMessages = {
       id: 'sale.InvoiceCard.voidInvoiceSuccess',
       defaultMessage: '發票作廢成功',
     },
+    voidInvoiceFailed: {
+      id: 'sale.InvoiceCard.voidInvoiceFailed',
+      defaultMessage: '發票作廢失敗：{reason}',
+    },
     voidInvoice: {
       id: 'sale.InvoiceCard.voidInvoice',
       defaultMessage: '作廢發票',

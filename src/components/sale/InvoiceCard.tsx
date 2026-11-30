@@ -15,7 +15,6 @@ import saleMessages from './translation'
 
 type TaxType = '1' | '2' | '3' | '9'
 
-
 type ActualInvoiceData = {
   no: string
   price: number
@@ -221,9 +220,18 @@ const InvoiceCard: React.FC<{
         },
       )
       .then(r => {
-        if (r.data.code === 'SUCCESS') {
+        // the server answers code SUCCESS whenever the call went through; ezPay's own verdict is in result.Status
+        const result = r.data?.result
+        if (r.data?.code === 'SUCCESS' && result?.Status === 'SUCCESS') {
           onClose?.()
           message.success(formatMessage(saleMessages.InvoiceCard.voidInvoiceSuccess))
+        } else {
+          message.error(
+            formatMessage(saleMessages.InvoiceCard.voidInvoiceFailed, {
+              reason: [result?.Status, result?.Message || r.data?.message].filter(Boolean).join(' '),
+            }),
+            10,
+          )
         }
       })
       .catch(handleError)

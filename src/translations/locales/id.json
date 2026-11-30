@@ -3172,6 +3172,7 @@
   "sale.InvoiceCard.uniformNumber": "Nomor pajak faktur",
   "sale.InvoiceCard.uniformTitle": "Judul faktur",
   "sale.InvoiceCard.voidInvoice": "Batalkan faktur",
+  "sale.InvoiceCard.voidInvoiceFailed": "Pembatalan faktur gagal: {reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "Pembatalan faktur berhasil",
   "sale.JitsiDemoModal.copyInviteLink": "Salin tautan undangan",
   "sale.JitsiDemoModal.endCall": "Akhiri panggilan",
