@@ -3279,6 +3279,7 @@
   "sale.InvoiceCard.uniformNumber": "發票統編",
   "sale.InvoiceCard.uniformTitle": "發票抬頭",
   "sale.InvoiceCard.voidInvoice": "作廢發票",
+  "sale.InvoiceCard.voidInvoiceFailed": "發票作廢失敗：{reason}",
   "sale.InvoiceCard.voidInvoiceSuccess": "發票作廢成功",
   "sale.JitsiDemoModal.copyInviteLink": "複製邀請連結",
   "sale.JitsiDemoModal.endCall": "結束通話",
