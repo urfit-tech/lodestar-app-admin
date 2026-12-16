@@ -194,6 +194,7 @@ const formMessages = {
     MEMBER_ADMIN: { id: 'form.PermissionGroup.MEMBER_ADMIN', defaultMessage: '所有會員列表功能' },
     MEMBER_PROPERTY_ADMIN: { id: 'form.PermissionGroup.MEMBER_PROPERTY_ADMIN', defaultMessage: '所有自訂欄位功能' },
     MEMBER_PHONE_ADMIN: { id: 'form.PermissionGroup.MEMBER_PHONE_ADMIN', defaultMessage: '檢視電話欄位' },
+    MEMBER_CODE_READ: { id: 'form.PermissionGroup.MEMBER_CODE_READ', defaultMessage: '查看會員代碼' },
     MEMBER_PROGRAM_TIMETABLE_EDIT: {
       id: 'form.PermissionGroup.MEMBER_PROGRAM_TIMETABLE_EDIT',
       defaultMessage: '編輯會員課表',
