@@ -32,7 +32,9 @@ export const useActivityCollection = (
           created_at
           activity_sessions {
             location
-            online_link
+            online_link_access {
+              online_link
+            }
           }
           activity_enrollments_aggregate {
             aggregate {
@@ -128,7 +130,7 @@ export const useActivityCollection = (
           },
           includeSessionTypes: [
             activity.activity_sessions.find(v => v.location) ? ('offline' as const) : null,
-            activity.activity_sessions.find(v => v.online_link) ? ('online' as const) : null,
+            activity.activity_sessions.find(v => v.online_link_access?.online_link) ? ('online' as const) : null,
           ].filter(notEmpty),
           startedAt:
             activity.activity_sessions_aggregate.aggregate?.min?.started_at &&
@@ -192,7 +194,9 @@ export const useActivityAdmin = (activityId: string) => {
                 id
                 title
                 location
-                online_link
+                online_link_access {
+                  online_link
+                }
               }
             }
             activity_ticket_enrollment_count {
@@ -205,7 +209,9 @@ export const useActivityAdmin = (activityId: string) => {
             started_at
             ended_at
             location
-            online_link
+            online_link_access {
+              online_link
+            }
             threshold
             description
             activity_enrollments_aggregate {
@@ -265,7 +271,7 @@ export const useActivityAdmin = (activityId: string) => {
                 type: v.activity_session_type as ActivityTicketSessionType,
                 title: v.activity_session.title || '',
                 location: v.activity_session.location || null,
-                onlineLink: v.activity_session.online_link || null,
+                onlineLink: v.activity_session.online_link_access?.online_link || null,
               })),
               enrollmentsCount: v.activity_ticket_enrollment_count?.enrollment_count || 0,
             })) || [],
@@ -276,7 +282,7 @@ export const useActivityAdmin = (activityId: string) => {
               startedAt: new Date(v.started_at),
               endedAt: new Date(v.ended_at),
               location: v.location || null,
-              onlineLink: v.online_link || null,
+              onlineLink: v.online_link_access?.online_link || null,
               threshold: v.threshold,
               description: v.description || '',
               maxAmount: {
